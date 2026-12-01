@@ -2,8 +2,8 @@
   'use strict';
 
   const destinations = {
-    pixel: 'http://localhost:3000/portfolio/#capabilities',
-    manga: 'http://localhost:5173/'
+    pixel: 'https://akazinhle.github.io/Fun-Portfolio/',
+    manga: 'https://akazinhle.github.io/Classic-Portfolio/'
   };
   const buttons = [...document.querySelectorAll('.choice[data-destination]')];
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;

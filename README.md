@@ -14,8 +14,8 @@ Then open <http://localhost:8000>.
 
 ## Destinations
 
-- **Classic Portfolio** → `http://localhost:5173/`
-- **Fun Portfolio** → `http://localhost:3000/portfolio/#capabilities`
+- **Classic Portfolio** → `https://akazinhle.github.io/Classic-Portfolio/`
+- **Fun Portfolio** → `https://akazinhle.github.io/Fun-Portfolio/`
 
 Both destinations are set in `chooser.js` near the top of the file.
 
