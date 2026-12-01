@@ -1,0 +1,9 @@
+Sakuga VFX
+MIT License. Copyright (c) 2026 Justin Finkelman.
+Source: https://github.com/finktheartist/sakuga-vfx
+The bundled assets/sakuga-button.js file is taken from the supplied Sakuga VFX ingest.
+
+PixelFX
+MIT License. Copyright (c) 2026 Patch and Hugo Duprez.
+Source: https://github.com/patch-gg/pixelfx
+The page's pixel ambience is an original implementation inspired by the supplied PixelFX repository. No PixelFX source modules or Patch Pixel font are redistributed.

@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10130f">
+  <meta name="description" content="Choose between two portfolio experiences.">
+  <title>Choose Your Portfolio</title>
+  <link rel="stylesheet" href="styles.css?v=10">
+  <script src="assets/sakuga-button.js" defer></script>
+  <script src="chooser.js?v=10" defer></script>
+</head>
+<body>
+  <div class="world world--pixel" aria-hidden="true">
+    <div class="pixel-haze"></div>
+    <div class="pixel-grid"></div>
+    <canvas id="flora-canvas" class="flora-canvas"></canvas>
+    <div class="pixel-ground"></div>
+  </div>
+  <div class="world world--manga" aria-hidden="true">
+    <div class="manga-halftone"></div>
+    <div class="manga-rays"></div>
+    <div class="manga-frame manga-frame--one"></div>
+    <div class="manga-frame manga-frame--two"></div>
+  </div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="transition-wash" aria-hidden="true"></div>
+
+  <main class="chooser" id="chooser">
+    <header class="intro">
+      <p class="eyebrow"><span class="eyebrow-line"></span> TWO PORTFOLIOS. TWO WORLDS.</p>
+      <h1>Choose <span>a portfolio</span></h1>
+      <p class="intro-copy">Same creator. Different dimensions.<br class="mobile-break"> Pick the experience that feels right.</p>
+    </header>
+
+    <section class="choices" aria-label="Choose a portfolio">
+      <article class="choice-wrap choice-wrap--pixel" data-world="pixel">
+        <div class="choice-kicker">
+          <span class="kicker-number">01</span>
+          <div class="device-badge device-badge--pixel" aria-label="PC only experience">
+            <svg class="device-icon" viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="1.5" y="2" width="13" height="9" rx="1.5"/>
+              <path d="M5.5 14h5M8 11v3"/>
+            </svg>
+            <span class="device-text">PC ONLY</span>
+          </div>
+        </div>
+        <button class="choice choice--pixel" type="button" data-destination="pixel" aria-label="Enter the Fun Portfolio">
+          <span class="choice-inner">
+            <span class="hold-fill" aria-hidden="true"></span>
+            <span class="choice-index">WORLD 01 <i>✦</i></span>
+            <span class="pixel-emblem" aria-hidden="true">
+              <svg viewBox="0 0 112 92" role="presentation">
+                <g class="pixel-sparkles">
+                  <rect x="12" y="13" width="4" height="4"/><rect x="94" y="25" width="4" height="4"/>
+                  <rect x="81" y="5" width="3" height="3"/><rect x="24" y="34" width="3" height="3"/>
+                </g>
+                <g class="pixel-tree">
+                  <rect x="49" y="56" width="14" height="26" fill="#8d5938"/>
+                  <rect x="45" y="62" width="6" height="6" fill="#b87846"/>
+                  <rect x="62" y="70" width="6" height="6" fill="#613b2b"/>
+                  <rect x="36" y="37" width="8" height="12" fill="#307a43"/>
+                  <rect x="43" y="25" width="27" height="29" fill="#4fae55"/>
+                  <rect x="31" y="43" width="17" height="14" fill="#3d9148"/>
+                  <rect x="63" y="39" width="19" height="16" fill="#3b9047"/>
+                  <rect x="49" y="13" width="16" height="12" fill="#72cd68"/>
+                  <rect x="51" y="20" width="7" height="5" fill="#b5ed83"/>
+                  <rect x="36" y="42" width="7" height="6" fill="#80d86e"/>
+                  <rect x="67" y="42" width="8" height="6" fill="#6ac762"/>
+                  <rect x="50" y="55" width="12" height="4" fill="#f4d978"/>
+                </g>
+                <g class="pixel-ground-art">
+                  <rect x="17" y="82" width="78" height="4" fill="#407b3c"/>
+                  <rect x="26" y="78" width="12" height="4" fill="#68b64e"/>
+                  <rect x="76" y="78" width="10" height="4" fill="#68b64e"/>
+                  <rect x="9" y="86" width="94" height="3" fill="#274f32"/>
+                </g>
+              </svg>
+            </span>
+            <span class="choice-title">Fun<br>Portfolio</span>
+            <span class="choice-description">A lively little world of<br>nature, pixels & personality.</span>
+            <span class="choice-action"><span class="action-dot"></span> HOLD TO EXPLORE <span class="action-arrow">↗</span></span>
+          </span>
+        </button>
+        <p class="world-caption">PIXEL ART <b>·</b> PLAYFUL MOTION <b>·</b> COLOR</p>
+      </article>
+
+      <div class="versus-mark" aria-hidden="true"><span>OR</span></div>
+
+      <article class="choice-wrap choice-wrap--manga" data-world="manga">
+        <div class="choice-kicker">
+          <span class="kicker-number">02</span>
+          <div class="device-badge device-badge--manga" aria-label="PC and mobile friendly experience">
+            <svg class="device-icon" viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="1.5" y="2" width="13" height="9" rx="1.5"/>
+              <path d="M5.5 14h5M8 11v3"/>
+            </svg>
+            <span class="device-plus" aria-hidden="true">+</span>
+            <svg class="device-icon" viewBox="0 0 16 16" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="4.5" y="1.5" width="7" height="13" rx="1.5"/>
+              <circle cx="8" cy="11.8" r=".6" fill="currentColor"/>
+            </svg>
+            <span class="device-text">PC &amp; MOBILE FRIENDLY</span>
+          </div>
+        </div>
+        <button class="choice choice--manga" type="button" data-destination="manga" aria-label="Enter the Classic Portfolio">
+          <span class="choice-inner">
+            <span class="hold-fill" aria-hidden="true"></span>
+            <span class="choice-index">WORLD 02 <i>✦</i></span>
+            <span class="comic-emblem" aria-hidden="true">
+              <span class="comic-burst"></span>
+              <span class="comic-speech">!</span>
+              <span class="comic-ink comic-ink--a"></span>
+              <span class="comic-ink comic-ink--b"></span>
+              <span class="comic-ink comic-ink--c"></span>
+            </span>
+            <span class="choice-title">Classic<br>Portfolio</span>
+            <span class="choice-description">A clean, bold page with<br>an inked point of view.</span>
+            <span class="choice-action"><span class="action-dot"></span> HOLD TO ENTER <span class="action-arrow">↗</span></span>
+          </span>
+        </button>
+        <p class="world-caption">MANGA INK <b>·</b> CLEAN LAYOUT <b>·</b> FOCUS</p>
+      </article>
+    </section>
+
+    <footer class="footnote">
+      <span class="footnote-desktop"><span class="footnote-mark">✳</span> HOVER TO FEEL THE DIFFERENCE <span class="footnote-divider">/</span> HOLD TO CHOOSE YOUR WORLD</span>
+      <span class="footnote-mobile"><span class="footnote-mark">✳</span> HOLD EITHER BUTTON TO CHOOSE YOUR WORLD</span>
+    </footer>
+  </main>
+</body>
+</html>
