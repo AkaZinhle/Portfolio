@@ -107,6 +107,7 @@
     let raf = 0;
     let startX = 0;
     let startY = 0;
+    let hapticPress = false;
     const baseScale = 1.035;
     const maxScale = 1.15;
 
@@ -120,6 +121,7 @@
       if (progress < 1) raf = requestAnimationFrame(updateCharge);
       else {
         pressStarted = 0;
+        hapticPress = false;
         button.classList.remove('is-pressing');
         button.classList.add('is-priming');
         launch(button, kind);
@@ -131,6 +133,12 @@
       startX = event.clientX || 0;
       startY = event.clientY || 0;
       pressStarted = performance.now();
+      hapticPress = event.pointerType === 'touch';
+      if (hapticPress && typeof navigator.vibrate === 'function') {
+        navigator.vibrate(reduceMotion
+          ? [8, 10, 12, 8, 20, 7, 35]
+          : [8, 190, 12, 165, 18, 140, 25, 115, 35, 95, 50, 80, 85, 72, 110]);
+      }
       button.classList.add('is-pressing');
       button.style.setProperty('--charge', '0');
       button.style.setProperty('--hold-scale', baseScale.toFixed(3));
@@ -155,6 +163,8 @@
       if (!pressStarted || launchLocked) return;
       pressStarted = 0;
       cancelAnimationFrame(raf);
+      if (hapticPress && typeof navigator.vibrate === 'function') navigator.vibrate(0);
+      hapticPress = false;
       button.classList.remove('is-pressing', 'is-priming');
       button.style.setProperty('--charge', '0');
       button.style.setProperty('--hold-scale', baseScale.toFixed(3));

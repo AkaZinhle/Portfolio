@@ -28,6 +28,7 @@ On mobile screens (≤760px), the gateway adapts into a vertical layout:
 - **Middle section**: The "Choose a portfolio" title and intro text, centered in a frosted glass dimensional card right on the equator between the two worlds.
 - **Bottom section**: World 02 ("Classic Portfolio") with its manga emblem, kicker, and "PC & MOBILE FRIENDLY" badge, floating in the inked paper world.
 - Hold either button until its fill completes to navigate; dragging or scrolling during a hold resets the fill so vertical touch gestures are never locked.
+- On touch devices that support the Vibration API, holding gives progressively stronger pulses with a final double-pulse; releasing early cancels the vibration.
 - The Classic route triggers the Sakuga VFX impact, burst, and white-paper brightening transition into the clean portfolio. The Fun Portfolio route plays the pixel burst with ambient particle motes and dark fade transition.
 
 The chooser is built primarily with HTML and CSS. JavaScript is used for the press timing, effects, and routing.
