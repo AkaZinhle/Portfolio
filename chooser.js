@@ -160,11 +160,20 @@
       button.style.setProperty('--hold-scale', baseScale.toFixed(3));
     }
 
+    function resetTouchFocus(event) {
+      endPress();
+      if (event.pointerType !== 'touch' || launchLocked) return;
+      button.blur();
+      document.body.classList.remove('has-pixel-focus', 'has-manga-focus');
+      pixelActive = false;
+      canvas.style.opacity = '.72';
+    }
+
     button.addEventListener('pointerdown', beginPress);
     button.addEventListener('pointermove', movePress, { passive: true });
-    button.addEventListener('pointerup', endPress);
-    button.addEventListener('pointercancel', endPress);
-    button.addEventListener('lostpointercapture', endPress);
+    button.addEventListener('pointerup', resetTouchFocus);
+    button.addEventListener('pointercancel', resetTouchFocus);
+    button.addEventListener('lostpointercapture', resetTouchFocus);
     button.addEventListener('keydown', (event) => {
       if ((event.key === ' ' || event.key === 'Enter') && !event.repeat) {
         event.preventDefault();
