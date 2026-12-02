@@ -645,12 +645,16 @@ body.is-clearing-manga .grain {
   }
   .choice-action {
     position: absolute;
-    bottom: 12%;
+    bottom: 17%;
     font-size: 7.5px;
     left: 0;
     right: 0;
-    justify-content: center;
+    display: block;
     text-align: center;
+  }
+  .choice-action .action-dot,
+  .choice-action .action-arrow {
+    display: none;
   }
 
   .device-badge {
