@@ -638,18 +638,19 @@ body.is-clearing-manga .grain {
   .choice-title {
     font-size: 19px;
     line-height: 0.92;
-    margin-top: 1px;
+    margin-top: -5px;
   }
   .choice-description {
     display: none; /* Keep buttons crisp and uncluttered */
   }
   .choice-action {
     position: absolute;
-    bottom: 7.5%;
+    bottom: 12%;
     font-size: 7.5px;
     left: 0;
     right: 0;
     justify-content: center;
+    text-align: center;
   }
 
   .device-badge {
@@ -663,7 +664,7 @@ body.is-clearing-manga .grain {
     box-shadow: 0 0 14px rgba(114, 220, 103, 0.22);
   }
   .world-caption {
-    margin-top: 18px !important;
+    margin-top: 34px !important;
     font-size: 7px;
     position: relative;
     z-index: 3;
@@ -743,7 +744,7 @@ body.is-clearing-manga .grain {
     font-size: 7px;
   }
   .world-caption {
-    margin-top: 12px !important;
+    margin-top: 34px !important;
     font-size: 6.5px;
   }
   .footnote {
