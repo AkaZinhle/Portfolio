@@ -634,11 +634,13 @@ body.is-clearing-manga .grain {
   .pixel-emblem, .comic-emblem {
     transform: scale(0.64);
     margin: -3px 0;
+    top: -12px;
   }
   .choice-title {
     font-size: 19px;
     line-height: 0.92;
     margin-top: -5px;
+    top: -12px;
   }
   .choice-description {
     display: none; /* Keep buttons crisp and uncluttered */
