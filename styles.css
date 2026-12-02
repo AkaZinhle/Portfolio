@@ -346,7 +346,13 @@ h1 span { color: var(--green); }
 .choice-wrap--manga .world-caption { color: #000; text-shadow: none; }
 .choice-wrap--manga .world-caption b { color: #000; }
 .footnote { margin-top: clamp(30px, 6vh, 60px); color: #000; font: 400 16px/1 var(--mono); letter-spacing: .17em; text-align: center; text-shadow: none; }
-.footnote-desktop { color: #000; text-shadow: none; }
+.footnote-desktop,
+.footnote-desktop .footnote-mark,
+.footnote-desktop .footnote-divider {
+  color: #fff;
+  -webkit-text-stroke: .55px #000;
+  text-shadow: none;
+}
 .footnote-mark { color: #000; margin-right: 7px; }
 .footnote-divider { margin: 0 8px; color: #000; }
 
